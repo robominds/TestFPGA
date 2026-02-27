@@ -35,3 +35,18 @@
 
 - Default generics assume a 27 MHz onboard oscillator.
 - If your board clock differs, update `CLK_HZ` in `top.vhd` or via generic override.
+
+## Development workflow
+
+1. Open `tang-nano-vhdl.gprj` in Gowin IDE.
+2. Edit RTL in `src/top.vhd`.
+3. Run Synthesis -> Place & Route -> Generate Bitstream.
+4. Program the generated `.fs` in Gowin Programmer (SRAM for quick test, Flash for power-on boot).
+5. Commit and push updates:
+
+   ```bash
+   cd /Users/markcastelluccio/projects/TestFPGA
+   git add -A
+   git commit -m "Describe your hardware/RTL change"
+   git push
+   ```
