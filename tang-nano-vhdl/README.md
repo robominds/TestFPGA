@@ -50,3 +50,11 @@
    git commit -m "Describe your hardware/RTL change"
    git push
    ```
+
+6. Optional shortcuts from repo root:
+
+   ```bash
+   make open
+   make status
+   make push MSG="Describe your hardware/RTL change"
+   ```
