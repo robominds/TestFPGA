@@ -1,0 +1,8 @@
+IO_LOC "clk_i" <CLK_PIN>;
+IO_PORT "clk_i" IO_TYPE=LVCMOS33;
+
+IO_LOC "btn_i" <BTN_PIN>;
+IO_PORT "btn_i" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+IO_LOC "led_o" <LED_PIN>;
+IO_PORT "led_o" IO_TYPE=LVCMOS33 DRIVE=8;
