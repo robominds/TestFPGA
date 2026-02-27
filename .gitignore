@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Gowin project outputs
+impl/
+log/
+report/
+project_cache/
+project_process_config.json
+
+# Generated bitstreams and programming files
+*.fs
+*.bin
+*.svf
+*.jed
+
+# Generic EDA temporary files
+*.log
+*.rpt
+*.tmp
+*.bak
+*.cache
